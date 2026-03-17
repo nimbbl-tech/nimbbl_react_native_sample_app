@@ -8,16 +8,8 @@ export const validateAmount = (amount: string): boolean => {
 export const validateUserDetails = (orderData: OrderData): string | null => {
   if (!orderData.userDetails) return null;
   
-  if (!orderData.firstName?.trim()) {
-    return 'Please enter your name.';
-  }
-  
   if (!orderData.mobileNumber?.trim()) {
     return 'Please enter your mobile number.';
-  }
-  
-  if (!orderData.email?.trim()) {
-    return 'Please enter your email address.';
   }
   
   return null;
