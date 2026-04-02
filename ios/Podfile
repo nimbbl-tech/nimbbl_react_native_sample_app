@@ -17,9 +17,6 @@ end
 target 'Sonic_RN_Example' do
   config = use_native_modules!
 
-  # Disable new architecture for compatibility with custom SDK
-  ENV['RCT_NEW_ARCH_ENABLED'] = '0'
-
   use_react_native!(
     :path => config[:reactNativePath],
     # An absolute path to your application root.
