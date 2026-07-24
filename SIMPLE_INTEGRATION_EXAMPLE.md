@@ -21,23 +21,7 @@ const nimbblSDK = NimbblSDK.getSharedInstance();
 await nimbblSDK.initialize();
 ```
 
-### 3. Set Up Unified Event Listener
-```typescript
-// UNIFIED: Handle all payment responses (success, failure, cancelled)
-nimbblSDK.addCheckoutResponseListener((data) => {
-  if (data.status === 'success') {
-    console.log('Payment Success:', data);
-    // Navigate to success screen or show success message
-    navigateToSuccessScreen();
-  } else {
-    console.log('Payment Failed:', data);
-    // Show error message or retry option
-    showErrorMessage('Payment failed. Please try again.');
-  }
-});
-```
-
-### 4. Start Payment
+### 3. Start Payment
 ```typescript
 // Start checkout with all optional parameters
 const checkoutResult = await nimbblSDK.checkout({
@@ -48,8 +32,8 @@ const checkoutResult = await nimbblSDK.checkout({
   paymentFlow: 'redirect' // Optional: 'redirect', 'phonepe', 'collect', 'intent' or '' for default
 });
 
-// The actual payment result will come through the event listener
-console.log('Checkout initiated:', checkoutResult);
+// `checkout()` resolves with the native SDK response payload
+console.log('Payment result:', checkoutResult);
 ```
 
 ## Complete Example Component
@@ -62,7 +46,6 @@ import { NimbblSDK } from 'nimbbl-mobile-react-native-sdk';
 const PaymentComponent = () => {
   useEffect(() => {
     initializeSDK();
-    setupEventListeners();
   }, []);
 
   const initializeSDK = async () => {
@@ -71,33 +54,24 @@ const PaymentComponent = () => {
     await nimbblSDK.initialize();
   };
 
-  const setupEventListeners = () => {
-    const nimbblSDK = NimbblSDK.getSharedInstance();
-    
-    // Use unified event listener for all payment responses
-    nimbblSDK.addCheckoutResponseListener((data) => {
-      if (data.status === 'success') {
-        Alert.alert('Success', 'Payment completed successfully!');
-        // Navigate to success screen
-      } else {
-        Alert.alert('Failed', 'Payment failed. Please try again.');
-        // Show retry option
-      }
-    });
-  };
-
   const handlePayment = async () => {
     try {
       const nimbblSDK = NimbblSDK.getSharedInstance();
       
       // Start checkout with all optional parameters
-      await nimbblSDK.checkout({
+      const result = await nimbblSDK.checkout({
         orderToken: 'YOUR_ORDER_TOKEN', // Required: Get this from your backend
         paymentModeCode: 'UPI', // Optional: 'UPI', 'CARD', 'NETBANKING', 'WALLET', 'EMI', 'CASH' or '' for all
         bankCode: 'HDFC', // Optional: Bank code for specific bank or '' for all banks
         walletCode: 'PAYTM', // Optional: Wallet code for specific wallet or '' for all wallets
         paymentFlow: 'redirect' // Optional: 'redirect', 'phonepe', 'collect', 'intent' or '' for default
       });
+
+      if (result?.status === 'success') {
+        Alert.alert('Success', 'Payment completed successfully!');
+      } else {
+        Alert.alert('Result', JSON.stringify(result));
+      }
     } catch (error) {
       Alert.alert('Error', 'Failed to start payment');
     }
@@ -117,9 +91,8 @@ export default PaymentComponent;
 
 Your integration is complete. The SDK handles all the complex payment flow, and you just need to:
 1. Initialize the SDK (with default production configuration)
-2. Set up unified checkout response listener
-3. Start checkout with your order token
-4. Handle the results in your event listener
+2. Start checkout with your order token
+3. Handle the results from the returned payload
 
 ## Key Features (v1.3.0)
 

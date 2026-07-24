@@ -2,7 +2,7 @@
 
 **🎉 First Release - Production Ready!**
 
-This is the official sample application for the **Nimbbl React Native SDK v1.3.2** - demonstrating how to integrate the Nimbbl payment gateway into your React Native application.
+This is the official sample application for the **Nimbbl React Native SDK** - demonstrating how to integrate the Nimbbl payment gateway into your React Native application.
 
 ## 🚀 Quick Integration Guide
 
@@ -55,6 +55,7 @@ const handlePayment = async () => {
       console.log('Payment failed:', result);
     }
   } catch (error) {
+    // `checkout()` throws only when checkout couldn't be initiated (e.g. native error / concurrent checkout)
     console.error('Payment error:', error);
   }
 };
@@ -106,7 +107,7 @@ The SDK requires these dependencies (already included in this sample app):
 ## 🏃‍♂️ Running the Sample App
 
 ### Prerequisites
-- Node.js >= 16
+- Node.js >= 20.19.4
 - React Native development environment set up
 - iOS Simulator (for iOS) or Android Emulator (for Android)
 

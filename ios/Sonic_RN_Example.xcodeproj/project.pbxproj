@@ -8,12 +8,12 @@
 
 /* Begin PBXBuildFile section */
 		08296A4156EEE01879B166A8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
-		0D4D7799E3D7ADA320A66AF0 /* libPods-Sonic_RN_Example-Sonic_RN_ExampleTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 49CEF41B30FEBD9A9197C4A7 /* libPods-Sonic_RN_Example-Sonic_RN_ExampleTests.a */; };
 		13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		38B501F378951070797EA712 /* libPods-Sonic_RN_Example.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 126D76EA4EE9EB4C8BFE25F0 /* libPods-Sonic_RN_Example.a */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
-		F5754C3AC8E8734847A2C89F /* libPods-Sonic_RN_Example.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F7EB0DBC36D6FBDAF6057EAE /* libPods-Sonic_RN_Example.a */; };
+		D3E5FA80790DE97C8ABC4AC9 /* libPods-Sonic_RN_Example-Sonic_RN_ExampleTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = BA0C4266D937E31875DBBC8A /* libPods-Sonic_RN_Example-Sonic_RN_ExampleTests.a */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -27,9 +27,8 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		002D9A29C426DFE7A6F81414 /* Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.debug.xcconfig"; path = "Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.debug.xcconfig"; sourceTree = "<group>"; };
 		00E356EE1AD99517003FC87E /* Sonic_RN_ExampleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Sonic_RN_ExampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		07B5B5AD674BEED3E44BC36C /* Pods-Sonic_RN_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Sonic_RN_Example.debug.xcconfig"; path = "Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		126D76EA4EE9EB4C8BFE25F0 /* libPods-Sonic_RN_Example.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Sonic_RN_Example.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07F961A680F5B00A75B9A /* Sonic_RN_Example.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sonic_RN_Example.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = Sonic_RN_Example/AppDelegate.h; sourceTree = "<group>"; };
 		13B07FB01A68108700A75B9A /* AppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = Sonic_RN_Example/AppDelegate.mm; sourceTree = "<group>"; };
@@ -37,12 +36,13 @@
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = Sonic_RN_Example/Info.plist; sourceTree = "<group>"; };
 		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = Sonic_RN_Example/main.m; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = Sonic_RN_Example/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		49CEF41B30FEBD9A9197C4A7 /* libPods-Sonic_RN_Example-Sonic_RN_ExampleTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Sonic_RN_Example-Sonic_RN_ExampleTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		6A1D3A2A6E6A0F6371865C4F /* Pods-Sonic_RN_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Sonic_RN_Example.release.xcconfig"; path = "Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example.release.xcconfig"; sourceTree = "<group>"; };
+		1B390A883F751CB1D642E2AE /* Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.debug.xcconfig"; path = "Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.debug.xcconfig"; sourceTree = "<group>"; };
+		636D3C3B6D01066C81008AAB /* Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.release.xcconfig"; path = "Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.release.xcconfig"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Sonic_RN_Example/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		9E0E355999916FCFBC8E72EB /* Pods-Sonic_RN_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Sonic_RN_Example.debug.xcconfig"; path = "Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		B72E80819A4147395919DFDC /* Pods-Sonic_RN_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Sonic_RN_Example.release.xcconfig"; path = "Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example.release.xcconfig"; sourceTree = "<group>"; };
+		BA0C4266D937E31875DBBC8A /* libPods-Sonic_RN_Example-Sonic_RN_ExampleTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Sonic_RN_Example-Sonic_RN_ExampleTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
-		F1E3953203CDAA90A41BF7DC /* Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.release.xcconfig"; path = "Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.release.xcconfig"; sourceTree = "<group>"; };
-		F7EB0DBC36D6FBDAF6057EAE /* libPods-Sonic_RN_Example.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Sonic_RN_Example.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -50,7 +50,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0D4D7799E3D7ADA320A66AF0 /* libPods-Sonic_RN_Example-Sonic_RN_ExampleTests.a in Frameworks */,
+				D3E5FA80790DE97C8ABC4AC9 /* libPods-Sonic_RN_Example-Sonic_RN_ExampleTests.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -58,7 +58,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F5754C3AC8E8734847A2C89F /* libPods-Sonic_RN_Example.a in Frameworks */,
+				38B501F378951070797EA712 /* libPods-Sonic_RN_Example.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -83,8 +83,8 @@
 			isa = PBXGroup;
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
-				F7EB0DBC36D6FBDAF6057EAE /* libPods-Sonic_RN_Example.a */,
-				49CEF41B30FEBD9A9197C4A7 /* libPods-Sonic_RN_Example-Sonic_RN_ExampleTests.a */,
+				126D76EA4EE9EB4C8BFE25F0 /* libPods-Sonic_RN_Example.a */,
+				BA0C4266D937E31875DBBC8A /* libPods-Sonic_RN_Example-Sonic_RN_ExampleTests.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -122,10 +122,10 @@
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				07B5B5AD674BEED3E44BC36C /* Pods-Sonic_RN_Example.debug.xcconfig */,
-				6A1D3A2A6E6A0F6371865C4F /* Pods-Sonic_RN_Example.release.xcconfig */,
-				002D9A29C426DFE7A6F81414 /* Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.debug.xcconfig */,
-				F1E3953203CDAA90A41BF7DC /* Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.release.xcconfig */,
+				9E0E355999916FCFBC8E72EB /* Pods-Sonic_RN_Example.debug.xcconfig */,
+				B72E80819A4147395919DFDC /* Pods-Sonic_RN_Example.release.xcconfig */,
+				1B390A883F751CB1D642E2AE /* Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.debug.xcconfig */,
+				636D3C3B6D01066C81008AAB /* Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -137,12 +137,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "Sonic_RN_ExampleTests" */;
 			buildPhases = (
-				368D5C40522DC93BAEC42750 /* [CP] Check Pods Manifest.lock */,
+				0F3113D02270E0FEE205AC06 /* [CP] Check Pods Manifest.lock */,
 				00E356EA1AD99517003FC87E /* Sources */,
 				00E356EB1AD99517003FC87E /* Frameworks */,
 				00E356EC1AD99517003FC87E /* Resources */,
-				24F5FD4BBDC7B2F8D4032C61 /* [CP] Embed Pods Frameworks */,
-				F454D45B2ED6279EBE180EDA /* [CP] Copy Pods Resources */,
+				29E4565B7285B44BB3A1088F /* [CP] Embed Pods Frameworks */,
+				5A3065E417792274EA79690B /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -158,13 +158,13 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Sonic_RN_Example" */;
 			buildPhases = (
-				CCD972A118FE2724E5F26623 /* [CP] Check Pods Manifest.lock */,
+				93FE41057F308658A35933A1 /* [CP] Check Pods Manifest.lock */,
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
-				8CFFE9FA977A374E022B4AB3 /* [CP] Embed Pods Frameworks */,
-				0F66E3FD3AAC22CB9ED5C54B /* [CP] Copy Pods Resources */,
+				9307122C45BD62C6909D7014 /* [CP] Embed Pods Frameworks */,
+				3CD3326FC5C48909ECA22509 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -248,49 +248,7 @@
 			shellPath = /bin/sh;
 			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
 		};
-		0F66E3FD3AAC22CB9ED5C54B /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		24F5FD4BBDC7B2F8D4032C61 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		368D5C40522DC93BAEC42750 /* [CP] Check Pods Manifest.lock */ = {
+		0F3113D02270E0FEE205AC06 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -312,7 +270,58 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
-		8CFFE9FA977A374E022B4AB3 /* [CP] Embed Pods Frameworks */ = {
+		29E4565B7285B44BB3A1088F /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		3CD3326FC5C48909ECA22509 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		5A3065E417792274EA79690B /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9307122C45BD62C6909D7014 /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -320,20 +329,16 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example/Pods-Sonic_RN_Example-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		CCD972A118FE2724E5F26623 /* [CP] Check Pods Manifest.lock */ = {
+		93FE41057F308658A35933A1 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -353,27 +358,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		F454D45B2ED6279EBE180EDA /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests/Pods-Sonic_RN_Example-Sonic_RN_ExampleTests-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -408,7 +392,7 @@
 /* Begin XCBuildConfiguration section */
 		00E356F61AD99517003FC87E /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 002D9A29C426DFE7A6F81414 /* Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.debug.xcconfig */;
+			baseConfigurationReference = 1B390A883F751CB1D642E2AE /* Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				GCC_PREPROCESSOR_DEFINITIONS = (
@@ -435,7 +419,7 @@
 		};
 		00E356F71AD99517003FC87E /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F1E3953203CDAA90A41BF7DC /* Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.release.xcconfig */;
+			baseConfigurationReference = 636D3C3B6D01066C81008AAB /* Pods-Sonic_RN_Example-Sonic_RN_ExampleTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				COPY_PHASE_STRIP = NO;
@@ -459,7 +443,7 @@
 		};
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 07B5B5AD674BEED3E44BC36C /* Pods-Sonic_RN_Example.debug.xcconfig */;
+			baseConfigurationReference = 9E0E355999916FCFBC8E72EB /* Pods-Sonic_RN_Example.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -494,7 +478,7 @@
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 6A1D3A2A6E6A0F6371865C4F /* Pods-Sonic_RN_Example.release.xcconfig */;
+			baseConfigurationReference = B72E80819A4147395919DFDC /* Pods-Sonic_RN_Example.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -586,6 +570,10 @@
 				);
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
+				);
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -593,11 +581,16 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
-				OTHER_LDFLAGS = "$(inherited)  ";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					" ",
+				);
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
 				USE_HERMES = true;
 			};
 			name = Debug;
@@ -655,6 +648,10 @@
 					"\"$(inherited)\"",
 				);
 				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
+				);
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -662,10 +659,15 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
-				OTHER_LDFLAGS = "$(inherited)  ";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					" ",
+				);
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
 				USE_HERMES = true;
 				VALIDATE_PRODUCT = YES;
 			};
